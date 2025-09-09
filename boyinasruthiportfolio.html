@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sruthi Boyina - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            text-align: center;
+        }
+        header {
+            background: #333;
+            color: #fff;
+            padding: 20px;
+        }
+        section {
+            margin: 20px;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        button {
+            background: #007bff;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Boyina Sruthi</h1>
+        <p>Fullstack Java Developer | React | Spring Boot | MySQL</p>
+    </header>
+    
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Results-driven Fullstack Java Developer with experience in designing and developing scalable web applications using Java, Spring Boot, React.js, and MySQL.</p>
+    </section>
+    
+    <section id="experience">
+        <h2>Work Experience</h2>
+        <h3>Aivariant - Fullstack Java Developer (Oct 2024 – Jan 2025)</h3>
+        <ul>
+            <li>Developed a Travel Planner web application enabling users to book trips and accommodations.</li>
+            <li>Designed interactive UI components with React.js, improving user experience.</li>
+            <li>Built and optimized RESTful APIs using Spring Boot.</li>
+            <li>Integrated Google Maps API for trip route planning and suggestions.</li>
+            <li>Implemented JWT-based authentication and Firebase for secure user management.</li>
+        </ul>
+    </section>
+    
+    <section id="projects">
+        <h2>Projects</h2>
+        <h3>ExploreEase - Travel Planner Application</h3>
+        <p>React.js, Spring Boot, MySQL, JWT Authentication</p>
+        <ul>
+            <li>Developed a feature-rich travel booking platform.</li>
+            <li>Integrated APIs for real-time weather updates and expense tracking.</li>
+        </ul>
+        
+        <h3>Employee Management System</h3>
+        <p>React, Node.js, Express.js, MySQL, JWT Authentication</p>
+        <ul>
+            <li>Designed a full-stack employee management system with role-based authentication.</li>
+            <li>Created RESTful APIs for CRUD operations with MySQL.</li>
+        </ul>
+    </section>
+    
+    <section id="skills">
+        <h2>Technical Skills</h2>
+        <ul id="skillsList">
+            <li>Java</li>
+            <li>Python</li>
+            <li>C++</li>
+            <li>React.js</li>
+            <li>Spring Boot</li>
+            <li>Node.js</li>
+            <li>MySQL</li>
+            <li>AWS</li>
+        </ul>
+    </section>
+    
+    <section id="certifications">
+        <h2>Certifications</h2>
+        <ul>
+            <li>Cloud Certification – NPTEL</li>
+            <li>Fullstack Java Developer – Java, Spring Boot, React, Database Design, REST API Development</li>
+        </ul>
+    </section>
+    
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:boyinayoshitha20@gmail.com">boyinayoshitha20@gmail.com</a></p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/sruthi-boyina-s24">linkedin.com/in/sruthi-boyina-s24</a></p>
+        <p>GitHub: <a href="https://github.com/boyina-sruthi">github.com/boyina-sruthi</a></p>
+        <h3>Send Me a Message</h3>
+        <form action="mailto:boyinayoshitha20@gmail.com" method="post" enctype="text/plain">
+            <input type="text" name="name" placeholder="Your Name" required><br>
+            <input type="email" name="email" placeholder="Your Email" required><br>
+            <textarea name="message" placeholder="Your Message" required></textarea><br>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+    
+    <script>
+        document.getElementById("skillsList").addEventListener("click", function(event) {
+            if(event.target.tagName === "LI") {
+                alert("You clicked on skill: " + event.target.innerText);
+            }
+        });
+    </script>
+</body>
+</html>
